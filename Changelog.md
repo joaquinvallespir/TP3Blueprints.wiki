@@ -13,7 +13,7 @@
 * Agregado **Medidor de Vida del jugador** (Indica la cantidad de vida actual del jugador)
 
 ## Items
-* Agregado **Botiquín** (Restaura la vida del jugador, Caja de Colisiones, Vida, Modelo, Texturas)
+* Agregado **Botiquín** (Restaura la vida del jugador al colisionar con él, Caja de Colisiones, Vida, Modelo, Texturas)
 
 ## Enemigos
 * Agregado **Minas** (La IA persigue al jugador, daña al jugador al colisionar con él, velocidad de movimiento, Barra de vida, Muerte, Drops, Puntaje, Caja de Colisiones, Modelo, Texturas)
